@@ -242,8 +242,7 @@
         </div>
         </div>
       <!-- TODO: swap the placeholder title below for the real episode title. -->
-      <div class="interview-card interview-card--video">
-        <a href="https://www.youtube.com/watch?v=iK_jTUOzTY8" target="_blank" style="display:block;color:inherit;text-decoration:none;">
+      <a class="interview-card interview-card--video" href="https://www.youtube.com/watch?v=iK_jTUOzTY8" target="_blank">
         <div class="interview-thumb" style="position:relative;">
         <img src="/assets/img/live-local-business.jpg" alt="Live Local Business Podcast — Dmitry Dragilev" loading="lazy" onerror="ytFallback(this,'iK_jTUOzTY8')">
         <div class="interview-play">▶</div>
@@ -255,10 +254,6 @@
         <p class="interview-meta"><span class="interview-date">November 10, 2026</span> · ▶ YouTube</p>
         </div>
         </a>
-        <div style="display:flex;flex-wrap:wrap;gap:16px;padding:0 16px 16px;">
-          <a href="https://www.livelocalwarmmarketing.com/courses" target="_blank" style="font-size:13px;font-weight:700;color:#0033ff;text-decoration:none;">Live Local Warm Marketing courses →</a>
-        </div>
-        </div>
       <div class="interview-card interview-card--video">
         <a href="https://www.youtube.com/watch?v=j2FEu11JCJo&amp;vq=hd720" target="_blank" style="display:block;color:inherit;text-decoration:none;">
         <div class="interview-thumb" style="position:relative;">
@@ -347,18 +342,6 @@
         <p class="interview-pod">MarketMuse Podcast</p>
         <p class="interview-title">How To Adjust Your Keyword Research Strategy For The Google Helpful Content Update</p>
         <p class="interview-meta"><span class="interview-date">November 1, 2022</span> · 13 min · ▶ YouTube</p>
-        </div>
-        </a>
-      <a class="interview-card interview-card--video" href="https://fast.wistia.net/embed/iframe/s5rwmspfpr" target="_blank">
-        <div class="interview-thumb interview-thumb--wistia" style="position:relative;">
-        <img src="/assets/img/mixergy-pr-masterclass.jpg" alt="Mixergy PR Masterclass w Dmitry Dragilev" loading="lazy" onerror="this.src='/assets/uploads/2025/01/podcast-icon.png';this.style.width='80px';this.style.height='80px';this.style.objectFit='contain';this.style.margin='auto'">
-        <div class="interview-play">▶</div>
-        <span style="position:absolute;top:8px;left:8px;background:#0033ff;color:#fff;font-size:10px;font-weight:800;letter-spacing:.5px;text-transform:uppercase;padding:4px 8px;border-radius:4px;">★ Favorite</span>
-        </div>
-        <div class="interview-info">
-        <p class="interview-pod">Mixergy</p>
-        <p class="interview-title">Mixergy PR Masterclass w Dmitry Dragilev</p>
-        <p class="interview-meta"><span class="interview-date">April 20, 2021</span> · 57 min · ▶ Watch</p>
         </div>
         </a>
     </div>
@@ -675,7 +658,7 @@
       </div>
     </div>
     <div style="display:flex;align-items:center;gap:20px;margin-top:28px;">
-      <button class="show-more-btn" id="showMoreBtn" onclick="toggleInterviews()">Show all 39 interviews ↓</button>
+      <button class="show-more-btn" id="showMoreBtn" onclick="toggleInterviews()">Show all 38 interviews ↓</button>
     </div>
   </div>
 </div>
@@ -863,7 +846,7 @@ function toggleInterviews(){
   if(more.classList.contains('visible')){
     more.classList.remove('visible');
     document.getElementById('archiveTitle').style.display='none';
-    btn.textContent='Show all 39 interviews ↓';
+    btn.textContent='Show all 38 interviews ↓';
   } else {
     more.classList.add('visible');
     document.getElementById('archiveTitle').style.display='';
